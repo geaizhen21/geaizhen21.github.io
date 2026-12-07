@@ -1,0 +1,70 @@
+aps.amazon.com, 7b06d33c-b32a-49a4-af0f-3a56d8709329, DIRECT
+rubiconproject.com, 18020, RESELLER, 0bfd66d529a55807
+smaato.com, 1100044650, RESELLER, 07bcf65f187117b4
+yieldmo.com, 2719019867620450718, RESELLER
+smartadserver.com, 4125, RESELLER, 060d053dcf45cbf3
+yahoo.com, 55029, RESELLER, e1a5b5b6e3255540
+adcolony.com, 44ef7fd4adebf701, RESELLER, 1ad675c9de6b5176
+indexexchange.com, 192410, RESELLER, 50b1c356f2c5c8fc
+admanmedia.com, 726, RESELLER
+betweendigital.com, 45263, DIRECT
+betweendigital.com, 44098, DIRECT
+adyoulike.com, f78b24039641337f06634ab9a3da4b48, RESELLER
+asdasd.com, 1243124124, direct
+asfasf.124，asfasf，11111
+bigo.sg, 1000113111, DIRECT
+rubiconproject.com,25686,reseller
+smartadserver.com,4695,reseller
+lijit.com,512006,reseller
+appsheep.com,b4070e679b974be9bf2150cde7d28b73,reseller
+taurusx.com,80066,reseller
+pubmatic.com,164891,reseller
+inmobi.com,791b84bdd791470faa8dca5f04e6a83b,reseller
+nextmillennium.io,14807,reseller
+bigo.sg,lev975dyzm,DIRECT
+loopme.com,13946,reseller
+bigo.sg,gsgw3belwd,DIRECT
+aralego.com,par-d2346aab7abd36b4cdd7bbd264ba92e2,reseller
+my-cast.tv,987137,reseller
+thunder-monetize.com,1723306631,reseller
+improvedigital.com,2534,reseller
+bigo.sg,qykwm0u9cr,DIRECT
+baidu.com2
+google.com2
+hyy1
+taurusx.com, 80066, RESELLER
+inmobi.com, 791b84bdd791470faa8dca5f04e6a83b, RESELLER, 83e75a7ae333ca9d
+rubiconproject.com, 25686, RESELLER, 0bfd66d529a55807
+aralego.com, par-D2346AAB7ABD36B4CDD7BBD264BA92E2, RESELLER
+my-cast.tv, 987137, RESELLER, 8c33fe1bd714ffd7
+lijit.com,512006, RESELLER, fafdf38b16bf6b2b #SOVRN
+pubmatic.com, 164891, RESELLER, 5d62403b186f2ace
+smartadserver.com, 4695, RESELLER, 060d053dcf45cbf3
+loopme.com, 13946, RESELLER, 6c8d5f95897a5a3b
+nextmillennium.io, 14807, RESELLER, 65bd090fa4a1e3d6
+thunder-monetize.com, 1723306631, RESELLER
+appsheep.com, b4070e679b974be9bf2150cde7d28b73, RESELLER
+improvedigital.com, 2534, RESELLER
+hyy2
+hyy3
+hyy4
+hyy5
+google.com
+inmobi.sg
+criteo.sg
+11
+testads.sg.com
+rubiconproject.com,25686,reseller
+smartadserver.com,4695,reseller
+lijit.com,512006,reseller
+appsheep.com,b4070e679b974be9bf2150cde7d28b73,reseller
+taurusx.com,80066,reseller
+pubmatic.com,164891,reseller
+inmobi.com,791b84bdd791470faa8dca5f04e6a83b,reseller
+nextmillennium.io,14807,reseller
+loopme.com,13946,reseller
+aralego.com,par-d2346aab7abd36b4cdd7bbd264ba92e2,reseller
+my-cast.tv,987137,reseller
+thunder-monetize.com,1723306631,reseller
+improvedigital.com,2534,reseller
+bigo.sg,1000113991,DIRECT
