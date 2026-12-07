@@ -26,6 +26,8 @@ loopme.com,13946,reseller
 bigo.sg,gsgw3belwd,DIRECT
 aralego.com,par-d2346aab7abd36b4cdd7bbd264ba92e2,reseller
 my-cast.tv,987137,reseller
+bigo.sg,ebd8gpe5jo,DIRECT
+bigo.sg,gsgw3belwd,DIRECT
 thunder-monetize.com,1723306631,reseller
 improvedigital.com,2534,reseller
 bigo.sg,qykwm0u9cr,DIRECT
